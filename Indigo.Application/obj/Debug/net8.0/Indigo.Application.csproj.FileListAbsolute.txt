@@ -1,0 +1,15 @@
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\bin\Debug\net8.0\Indigo.Application.deps.json
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\bin\Debug\net8.0\Indigo.Application.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\bin\Debug\net8.0\Indigo.Application.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\bin\Debug\net8.0\Indigo.Domain.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\bin\Debug\net8.0\Indigo.Domain.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.csproj.AssemblyReference.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.AssemblyInfoInputs.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.AssemblyInfo.cs
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.A.6541852C.Up2Date
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\refint\Indigo.Application.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\Indigo.Application.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Application\obj\Debug\net8.0\ref\Indigo.Application.dll

@@ -1,0 +1,17 @@
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Infrastructure.deps.json
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Infrastructure.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Infrastructure.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Application.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Domain.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Domain.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\bin\Debug\net8.0\Indigo.Application.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.AssemblyInfo.cs
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.I.F0202E6E.Up2Date
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\refint\Indigo.Infrastructure.dll
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\Indigo.Infrastructure.pdb
+C:\Users\Usuario\Dropbox\Cristian\Documents\ingenieria_software\Pruebas tecnicas\Indigo\Indigo.Infrastructure\obj\Debug\net8.0\ref\Indigo.Infrastructure.dll

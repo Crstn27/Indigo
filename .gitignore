@@ -1,0 +1,81 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+artifacts/
+publish/
+TestResults/
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# ASP.NET temporary files
+appsettings*.Local.json
+appsettings*.Secrets.json
+secrets.json
+
+# Entity Framework / Migrations
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs, coverage and diagnostics
+*.log
+coverage/
+coverage*.xml
+*.trx
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# JetBrains Rider
+.idea/
+*.iml
+
+# Test host / diagnostic
+*.pidb
+*.seed
+
+# Azure / containers
+.docker/
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Files created by Visual Studio publish
+PublishProfiles/
+*.Publish.xml
+
+# JetBrains Rider caches
+.idea/
+
+# Misc
+*.vsix
+*.cache
+.vscode-test
+
+# Ignore local secrets / credential stores
+credentials.json
+*.pfx
+*.cer
+
+# Ignore project build artifacts in subprojects too
+**/bin/
+**/obj/
